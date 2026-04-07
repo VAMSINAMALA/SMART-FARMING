@@ -1,0 +1,50 @@
+/* LoginSignup.css */
+.login-background {
+  background: url('/home.jpg') no-repeat center center/cover;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  padding-top: 350px; /* Adjust this value to move it lower */
+}
+
+.login-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.login-content input,
+.login-content button {
+  backdrop-filter: blur(1px);
+  background: rgba(255, 255, 255, 0.15);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 12px;
+  padding: 0.75rem 1rem;
+  margin: 0.4rem;
+  width: 280px;
+  color: white;
+  font-size: 1rem;
+  outline: none;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.login-content input::placeholder {
+  color: #ddd;
+}
+
+.login-content button {
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.login-content button:hover {
+  background: rgba(255, 255, 255, 0.25);
+}
+
+.login-content p {
+  color: white;
+  margin-top: 1rem;
+  text-decoration: underline;
+  cursor: pointer;
+  font-size: 0.95rem;
+}

@@ -1,0 +1,61 @@
+/* src/styles/PesticideDetection.css */
+
+.pest-detection-container {
+  background-color: transparent;
+  color: #fff;
+  padding: 40px 20px;
+  min-height: 100vh;
+  text-align: center;
+}
+
+.pest-detection-container h2 {
+  color: #000000;
+  margin-bottom: 20px;
+}
+
+.custom-upload-button {
+  display: inline-block;
+  padding: 10px 20px;
+  background-color: transparent;
+  color: rgb(0, 0, 0);
+  border-radius: 8px;
+  cursor: pointer;
+  margin-bottom: 10px;
+}
+
+.image-preview {
+  max-width: 300px;
+  margin: 20px 0;
+  border-radius: 10px;
+  border: 2px solid #000000;
+}
+
+button {
+  background-color: #000000;
+  color: #ffffff;
+  padding: 12px 24px;
+  font-weight: bold;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #ffffff;
+  color: #000;
+}
+
+.result-box {
+  margin-top: 30px;
+  font-size: 20px;
+}
+
+.result-box span {
+  color: #000000;
+  font-weight: bold;
+}
+
+.error {
+  color: red;
+  font-weight: bold;
+}

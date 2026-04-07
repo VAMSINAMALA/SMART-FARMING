@@ -1,0 +1,41 @@
+.earnings-container {
+  background-color: transparent;
+  color: #fff;
+  padding: 2rem;
+  min-height: 90vh; /* Make sure it fills nicely under Navbar */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.earnings-details {
+  background-color: transparent;
+  border: 2px solid rgb(3, 3, 3);
+  padding: 1.5rem;
+  border-radius: 12px;
+  max-width: 500px;
+  margin-top: 1rem;
+  width: 100%;
+}
+
+.crop-dropdown {
+  padding: 10px;
+  margin: 10px 0;
+  font-size: 16px;
+  border-radius: 8px;
+  background-color: transparent;
+  color: #fffbfb;
+  border: 2px solid rgb(0, 0, 0); /* Match the green accent */
+  transition: border-color 0.3s, background-color 0.3s;
+}
+
+.crop-dropdown:hover {
+  border-color: rgb(0, 0, 0);
+  background-color: #111; /* Slight highlight on hover */
+}
+
+.error {
+  color: red;
+  margin-top: 1rem;
+}

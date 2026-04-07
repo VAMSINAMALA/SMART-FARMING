@@ -1,0 +1,34 @@
+/* === Global Reset (Safe for All Pages) === */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* Body should allow full width and height, but not force anything weird */
+body {
+  background-color: #000;
+  background-image: url('/home.jpg');
+  background-size: cover;
+  background-position: center;
+  color: #fff;
+  padding: 10px 10px;
+  padding-top: 10px; /* Added to push content below the navbar */
+  min-height: 70vh;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Avoid full-page centering unless a component does it intentionally */
+#root {
+  width: 100%;
+  min-height: 90vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Optional: add basic utility container class for page content */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 10px;
+}

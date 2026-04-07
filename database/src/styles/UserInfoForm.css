@@ -1,0 +1,65 @@
+/* src/styles/UserInfoForm.css */
+
+.user-info-container {
+  background-image: url('/home.jpg'); /* Add this */
+  background-size: cover; /* Cover entire container */
+  background-position: center; /* Center the image */
+  background-repeat: no-repeat; /* Prevent tiling */
+  color: #fff;
+  min-height: 100vh;
+  padding: 40px;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start; /* Start from top */
+  position: relative; /* For absolute positioning */
+}
+
+.user-info-form {
+  background-color: rgba(113, 113, 113, 0.1); /* Semi-transparent dark */
+  padding: 30px;
+  border-radius: 10px;
+  width: 100%;
+  max-width: 500px;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.3);
+  left: 50%;
+  /* Position adjustments */
+  margin-top: 70px; /* ⭐ Edit this value to move up/d Alternative Alternative: Use absolute positioning */
+  /* position: absolute;
+     top: 20%; /* Edit this percentage */
+}
+
+  
+  .user-info-form h2 {
+    text-align: center;
+    margin-bottom: 25px;
+    font-size: 22px;
+  }
+  
+  .user-info-form input,
+  .user-info-form select {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    background-color: #000000;
+    color: #fff;
+    border: 1px solid #555;
+    border-radius: 5px;
+    font-size: 25px;
+  }
+  
+  .user-info-form button {
+    width: 100%;
+    padding: 12px;
+    background-color: #fff;
+    color: #000;
+    border: none;
+    font-weight: bold;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 15px;
+  }
+  
+  .user-info-form button:hover {
+    background-color: #ccc;
+  }
+  

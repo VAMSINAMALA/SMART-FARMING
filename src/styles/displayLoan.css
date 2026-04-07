@@ -1,0 +1,108 @@
+/* Container styling */
+.loan-container {
+  background-color: transparent;
+  color: rgb(0, 0, 0);
+  min-height: 100vh;
+  padding: 20px;
+  padding-top: 60px; /* Space below the navbar */
+  box-sizing: border-box;
+  background-image: url('/home.jpg');
+  background-size: cover;
+  background-position: center;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center; /* Center children horizontally */
+  text-align: center;
+}
+
+/* Title styling */
+.loan-container h1 {
+  margin-bottom: 30px;
+  font-size: 2.5rem;
+}
+
+/* Dropdown container */
+.dropdown-container {
+  margin-bottom: 20px;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+.dropdown-container select {
+  padding: 10px;
+  font-size: 16px;
+  border-radius: 8px;
+  border: 1px solid black;
+  min-width: 200px;
+  background-color: transparent;
+  color: #000;
+}
+
+/* Grid for loan cards */
+.loan-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 20px;
+  width: 100%;
+  max-width: 1000px;
+}
+
+/* Loan card styling */
+.loan-card {
+  background-color: transparent;
+  padding: 20px;
+  border-radius: 12px;
+  cursor: pointer;
+  text-align: center;
+  transition: 0.3s;
+  border: 1px solid #00000000;
+  backdrop-filter: blur(4px);
+  color: #000;
+}
+
+.loan-card:hover {
+  background-color: #ffffff;
+}
+
+/* Modal background */
+.loan-modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1050;
+  padding-top: 60px;
+}
+
+/* Modal content */
+.modal-content {
+  background: rgba(255, 255, 255, 0.297);
+  padding: 30px;
+  border-radius: 15px;
+  max-width: 90%;
+  max-height: 90%;
+  overflow-y: auto;
+  position: relative;
+  color: #000000;
+  backdrop-filter: blur(10px);
+}
+
+/* Close button */
+.close-button {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  background: rgb(0, 0, 0);
+  color: #fff;
+  border: none;
+  border-radius: 50%;
+  padding: 8px;
+  cursor: pointer;
+}

@@ -1,0 +1,98 @@
+/* src/styles/PredictCrop.css */
+
+.predict-crop-container {
+  display: flex;
+  height: 100vh;
+  width: 100%;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #fff;
+}
+
+.overlay-form {
+  position: absolute;
+  width: 100%;
+  height: 75%;
+}
+
+/* General input styles */
+.input {
+  position: absolute;
+  padding: 6px 25px;
+  font-size: 16px;
+  font-weight: bold;
+  border: black solid 1px;
+  background-color: transparent;
+  color: #000;
+  text-align: center;
+}
+
+/* Specific positioning and size adjustments for each input */
+.temp {
+  top: 20.5%;
+  left: 40%;
+  width: 350px; /* You can set different widths if needed */
+  font-size: 18px; /* Adjust font size for the 'temp' input */
+  padding: 10px 16px; /* Adjust padding for 'temp' input */
+}
+
+.humidity {
+  top: 30.5%;
+  left: 40%;
+  width: 350px; /* Custom width for the 'humidity' input */
+  font-size: 18px; /* Smaller font size for the 'humidity' input */
+  padding: 10px 16px; /* Default padding for 'humidity' input */
+}
+
+.ph {
+  top: 40.5%;
+  left: 40%;
+  width: 350px; /* Custom width for the 'ph' input */
+  font-size: 18px; /* Default font size for 'ph' input */
+  padding: 10px 16px; /* Adjust padding for 'ph' input */
+}
+
+.rainfall {
+  top: 50.5%;
+  left: 40%;
+  width: 350px; /* Custom width for the 'rainfall' input */
+  font-size: 18px; /* Adjust font size for 'rainfall' input */
+  padding: 10px 16px; /* Adjust padding for 'rainfall' input */
+}
+
+
+.input::placeholder {
+  color: black;
+}
+
+.predict-btn {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translateX(-50%);
+  padding: 12px 24px;
+  font-size: 18px;
+  border-radius: 10px;
+  border: none;
+  background-color: #000000; /* Default green */
+  color: rgb(255, 255, 255);
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+/* NEW - ADD THIS BELOW */
+.predict-btn:hover {
+  background-color: #8B4513; /* Brown on hover */
+}
+
+
+.result {
+  position: absolute;
+  top: 55.9%;
+  left: 51.1%;
+  transform: translateX(-50%);
+  background-color: #000000;
+  padding: 10px 20px;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: bold;
+}
